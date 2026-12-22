@@ -8,7 +8,7 @@ image: /assets/images/argo-horizontal-color.png
 tags:
 - Kubernetes
 - Argo
-title: Integrating Argo Workflows and Events
+Title: Integrating Argo Workflows and Events
 versions:
 - software: Kubernetes
   versions:

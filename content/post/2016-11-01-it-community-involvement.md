@@ -8,7 +8,7 @@ date: "2016-11-01T14:55:50Z"
 id: 415
 tags:
 - VMUG
-title: IT Community Involvement
+Title: IT Community Involvement
 url: /BrettsITBlog/2016/11/it-community-involvement/
 ---
 It';s coming up to two years that I have been running this blog, and roughly the same amount of time since I started being involved in the IT community. I thought it';s a good time to sit back and reflect on being involved in the IT community and maybe help some people looking to do the same.

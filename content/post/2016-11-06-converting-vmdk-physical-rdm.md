@@ -10,7 +10,7 @@ tags:
 - RDM
 - VMware
 - vSphere
-title: Converting VMDK to Physical RDM
+Title: Converting VMDK to Physical RDM
 url: /BrettsITBlog/2016/11/converting-vmdk-physical-rdm/
 ---
 

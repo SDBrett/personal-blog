@@ -8,7 +8,7 @@ summary: RabbitMQ causes join cluster process to hang when adding new vRA nodes.
 tags:
 - vRA
 - VMware
-title: Adding vRA Replica Stuck
+Title: Adding vRA Replica Stuck
 ---
 
 Recently when attempting to add additional vRA appliances to a 7.4 cluster, I came across an issue where the process became stuck.

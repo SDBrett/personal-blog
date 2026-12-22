@@ -7,7 +7,7 @@ tags:
 - Career
 - Reviews
 - PluralSight
-title: 'Review: PluralSight Offline Player OSX Beta'
+Title: 'Review: PluralSight Offline Player OSX Beta'
 url: /BrettsITBlog/2017/03/review-pluralsight-offline-player-osx-beta/
 ---
 

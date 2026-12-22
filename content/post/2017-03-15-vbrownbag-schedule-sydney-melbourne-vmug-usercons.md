@@ -7,7 +7,7 @@ tags:
 - Community
 - vBrownBag
 - VMUG
-title: vBrownBag Schedule Sydney and Melbourne VMUG UserCons
+Title: vBrownBag Schedule Sydney and Melbourne VMUG UserCons
 url: /BrettsITBlog/2017/03/vbrownbag-schedule-sydney-melbourne-vmug-usercons/
 ---
 

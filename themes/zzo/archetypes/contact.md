@@ -1,7 +1,7 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
+Title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
-description: 
+Description: 
 type: contact
 service: formspree # formspree, getform
 formId: ""

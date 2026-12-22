@@ -7,7 +7,7 @@ id: 287
 tags:
 - Microsoft
 - Windows
-title: MS Local Administrator Password Solution. Part 1
+Title: MS Local Administrator Password Solution. Part 1
 url: /BrettsITBlog/2016/06/ms-local-administrator-password-solution-part-1/
 ---
 In May 2015 Microsoft released Local Administrator Password Solution (LAPS) to help address the issue of keeping local administrator accounts secure. Setting the account password by GPO generally means a large number of computers will have the same password.

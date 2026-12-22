@@ -4,7 +4,7 @@
 <script type="text/javascript">
   var gitment = new Gitment({
     id: '{{ .Date }}',
-    title: '{{ .Title }}',
+    Title: '{{ .Title }}',
     link: decodeURI(location.href),
     desc: '{{ .Summary }}',
     owner: '{{ .Site.Params.gitment.owner }}',

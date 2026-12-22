@@ -6,7 +6,7 @@ date: "2019-11-11T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes, Daemonsets
+Title: Kubernetes, Daemonsets
 versions:
 - software: Kubernetes
   versions:

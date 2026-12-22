@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2017-11-21T00:00:00Z"
-description: Gather and analyze business requirements
+Description: Gather and analyze business requirements
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 1.1
+Title: VCAP7-CMA Objective 1.1
 ---
 
 Holding workshops with business stakeholders is the primary method of gathering business requirements. The goal of requirement gathering is to understand what the business is trying to acheive. Requirement workshops may also provide the constraints which we must work within.

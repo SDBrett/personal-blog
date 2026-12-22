@@ -6,7 +6,7 @@ categories:
 - Community
 date: "2016-12-01T08:35:11Z"
 id: 531
-title: First Experience with VDM30in30
+Title: First Experience with VDM30in30
 url: /BrettsITBlog/2016/12/first-experience-with-vdm30in30/
 ---
 

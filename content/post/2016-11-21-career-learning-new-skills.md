@@ -10,7 +10,7 @@ tags:
 - Career
 - Education
 - Learning
-title: 'Career: Learning new skills'
+Title: 'Career: Learning new skills'
 url: /BrettsITBlog/2016/11/career-learning-new-skills/
 ---
 Learning new skills is essential to stay relevant. If we are not learning new things, we are going backwards. This is not to say you should study at every moment. But, there is a need to learning something new.

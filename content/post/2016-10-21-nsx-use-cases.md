@@ -6,7 +6,7 @@ date: "2016-10-21T09:46:29Z"
 id: 376
 tags:
 - Vmware
-title: NSX Use Cases
+Title: NSX Use Cases
 url: /BrettsITBlog/2016/10/nsx-use-cases/
 ---
 Whenever evaluating a product / technology, the question of "What problem does this solve?&#8221; should always be asked. Many times. This is how we understand the value and justify the expense, which can be very substantial. With that in mind, lets jump into some NSX Use Cases.

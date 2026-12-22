@@ -9,7 +9,7 @@ tags:
 - VMware
 - vRA
 - vRO
-title: 'CHEF: Integration with vRA, Client installation workflows'
+Title: 'CHEF: Integration with vRA, Client installation workflows'
 url: /BrettsITBlog/2017/09/chef-integration-vra-client-installation-workflows/
 ---
 

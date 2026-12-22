@@ -15,7 +15,7 @@
     "@type": "WebPage",
     "url" : {{ .Permalink }},
     "name": {{ .Title }},
-    {{ with $.Param "description" -}}
+    {{ with $.Description -}}
     "description": {{ . }},
     {{ end -}}
     {{ end -}}

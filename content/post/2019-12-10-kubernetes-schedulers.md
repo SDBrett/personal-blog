@@ -6,7 +6,7 @@ date: "2019-12-10T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Schedulers
+Title: Schedulers
 versions:
 - software: Kubernetes
   versions:

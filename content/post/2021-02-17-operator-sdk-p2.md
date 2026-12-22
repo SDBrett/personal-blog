@@ -9,7 +9,7 @@ image: /assets/images/operator_logo_sdk_color.svg
 tags:
 - Kubernetes
 - Operators
-title: Operator SDK Part 2
+Title: Operator SDK Part 2
 versions:
 - software: Kubernetes
   versions:

@@ -11,7 +11,7 @@ tags:
 - Career
 - Communication
 - skills
-title: Top 3 Communication Skills Every IT Person Needs
+Title: Top 3 Communication Skills Every IT Person Needs
 url: /BrettsITBlog/2016/12/top-3-communication-skills-every-person-needs/
 ---
 

@@ -10,7 +10,7 @@ tags:
 - VCDX
 - VMUG
 - VMware
-title: Thoughts on VCDX Workshop
+Title: Thoughts on VCDX Workshop
 url: /BrettsITBlog/2016/11/thoughts-vcdx-workshop/
 ---
 

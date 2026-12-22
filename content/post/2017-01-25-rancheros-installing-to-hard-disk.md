@@ -10,7 +10,7 @@ image: /wp-content/uploads/2017/01/rancheros-logo-01.png
 tags:
 - Linux
 - RancherOS
-title: 'RancherOS: Installing to hard disk'
+Title: 'RancherOS: Installing to hard disk'
 url: /BrettsITBlog/2017/01/rancheros-installing-to-hard-disk/
 ---
 

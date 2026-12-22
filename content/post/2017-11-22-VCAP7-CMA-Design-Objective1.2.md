@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2017-11-22T00:00:00Z"
-description: Gather and analyze use cases
+Description: Gather and analyze use cases
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 1.2
+Title: VCAP7-CMA Objective 1.2
 ---
 
 

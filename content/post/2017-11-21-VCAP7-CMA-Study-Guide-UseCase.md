@@ -6,7 +6,7 @@ date: "2017-11-21T00:00:00Z"
 tags:
 - VMware
 - vRA
-title: VCAP7 CMA Study Guide Use Case
+Title: VCAP7 CMA Study Guide Use Case
 ---
 
 As part of the VCAP7-CMA Design study guide, I have put together a use case which will be used to provide context when addressing each of the exam objectives.

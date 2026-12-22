@@ -6,7 +6,7 @@ date: "2020-11-16"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Network Policy Deep Drive P1 - Default policies
+Title: Network Policy Deep Drive P1 - Default policies
 versions:
 - software: Kubernetes
   versions:

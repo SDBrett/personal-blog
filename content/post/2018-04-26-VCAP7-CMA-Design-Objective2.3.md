@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2018-04-26T00:00:00Z"
-description: Build Availability Requirements into the Logical Design
+Description: Build Availability Requirements into the Logical Design
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 2.3
+Title: VCAP7-CMA Objective 2.3
 ---
 
 Availability requirements are those which refer to service resiliency to service fault. This is seperate from server availability as services could be redundant across multiple servers. 

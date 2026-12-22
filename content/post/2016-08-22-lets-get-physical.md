@@ -9,7 +9,7 @@ tags:
 - fitness
 - health
 - work life balance
-title: Lets get Physical
+Title: Lets get Physical
 url: /BrettsITBlog/2016/08/lets-get-physical/
 ---
 There&#8217;s an old saying "Heathy body, healthy mind&#8221; and it&#8217;s something I agree with strongly. Being physically active is something I find very helpful for my work and personal life. Due to this, I would like to deviate from the technical side of things and write a post about lifestyle.

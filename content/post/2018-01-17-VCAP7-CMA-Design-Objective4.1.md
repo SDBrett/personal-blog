@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2018-01-17T00:00:00Z"
-description: Determine Use Cases for Multi-Tenancy
+Description: Determine Use Cases for Multi-Tenancy
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 4.1
+Title: VCAP7-CMA Objective 4.1
 ---
 
 When designing a vRA solution, a common question is "Does this use case fit business groups or multi-tenancy?". The key to answering this question is to determining what level of isolation entities require.

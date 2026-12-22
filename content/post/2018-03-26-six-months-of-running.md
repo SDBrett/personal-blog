@@ -3,8 +3,8 @@ author: Brett Johnson
 categories:
 - fitness
 date: "2018-03-26T00:00:00Z"
-description: Been running a bit, now writting about it
-title: 6 Months of Enjoying Running
+Description: Been running a bit, now writting about it
+Title: 6 Months of Enjoying Running
 ---
 
 A bit over 12 months ago, I signed up for the Melbourne Run for the Kids charity run. The original goal to was use the looming 15KM race as motivation to improve my aerobic fitness.

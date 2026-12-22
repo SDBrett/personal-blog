@@ -9,7 +9,7 @@ tags:
 - VMware
 - vRA
 - vRO
-title: 'CHEF: vRA Integration, Property Groups and Blueprints'
+Title: 'CHEF: vRA Integration, Property Groups and Blueprints'
 url: /BrettsITBlog/2017/09/chef-vra-integration-property-groups-and-blueprints/
 ---
 

@@ -7,7 +7,7 @@ date: "2020-03-02T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes Configmaps
+Title: Kubernetes Configmaps
 versions: null
 ---
 

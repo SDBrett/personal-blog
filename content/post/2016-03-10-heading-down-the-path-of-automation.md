@@ -4,7 +4,7 @@ categories:
 - Career
 date: "2016-03-10T21:21:59Z"
 id: 189
-title: Heading down the path of automation
+Title: Heading down the path of automation
 url: /BrettsITBlog/2016/03/heading-down-the-path-of-automation/
 ---
 It's hard to work in the IT industry and not hear about automation on practically a daily basis. For quite a while I always saw automation as something for large companies that are deploying numerous servers compared to the one off file server or DC that I am used to with the clients I deal with. So happily I went along with the notion that this isn't for me.

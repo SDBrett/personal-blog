@@ -7,7 +7,7 @@ tags:
 - HowTo
 - Linux
 - VMware
-title: VMware Workstation 14 Linux Not Enough Memory
+Title: VMware Workstation 14 Linux Not Enough Memory
 url: /BrettsITBlog/2017/11/vmware-workstation-14-linux-not-enough-memory/
 ---
 

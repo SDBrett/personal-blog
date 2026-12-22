@@ -4,7 +4,7 @@ categories:
 - vBrownBag
 date: "2016-02-12T15:42:35Z"
 id: 154
-title: vBrownBag APAC Admin Utility Series
+Title: vBrownBag APAC Admin Utility Series
 url: /BrettsITBlog/2016/02/vbrownbag-apac-admin-utility-servies/
 ---
 vBrownBag APAC is currently setting up a new series of podcasts for 2016, starting on the 10th of March. The podcasts will be live streamed and recorded at 9 PM NZDST and uploaded to YouTube after the show.

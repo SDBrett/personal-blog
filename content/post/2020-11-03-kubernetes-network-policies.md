@@ -6,7 +6,7 @@ date: "2020-11-02"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Network Policies
+Title: Network Policies
 versions:
 - software: Kubernetes
   versions:

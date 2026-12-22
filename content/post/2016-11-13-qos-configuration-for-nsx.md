@@ -12,7 +12,7 @@ tags:
 - QoS
 - vDS
 - VMware
-title: Quality of Service with NSX
+Title: Quality of Service with NSX
 url: /BrettsITBlog/2016/11/qos-configuration-for-nsx/
 ---
 

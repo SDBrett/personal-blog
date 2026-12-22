@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2017-11-29T00:00:00Z"
-description: Differentiate requirements, risks, constraints and assumptions
+Description: Differentiate requirements, risks, constraints and assumptions
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 1.3
+Title: VCAP7-CMA Objective 1.3
 ---
 
 During design workshops, we gather not only requirements, but also constraints which limit our choices. After inital workshops, we should building our design. Initially during this process we will need to make a number of assumptions and uncover potential risks. Assumptions need to be validated and risks raised throughout the process.

@@ -13,7 +13,7 @@ tags:
 - PowerShell
 - Script
 - Windows
-title: Discover and Clear Admin Count Attribute with PowerShell
+Title: Discover and Clear Admin Count Attribute with PowerShell
 url: /BrettsITBlog/2016/12/discover-clear-admincount-powershell/
 ---
 

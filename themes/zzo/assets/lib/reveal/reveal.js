@@ -1636,14 +1636,14 @@
       registeredKeyBindings[binding.keyCode] = {
         callback: callback,
         key: binding.key,
-        description: binding.description
+        Description: binding.description
       };
     }
     else {
       registeredKeyBindings[binding] = {
         callback: callback,
         key: null,
-        description: null
+        Description: null
       };
     }
 

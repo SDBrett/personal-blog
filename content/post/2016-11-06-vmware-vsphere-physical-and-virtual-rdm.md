@@ -12,7 +12,7 @@ tags:
 - Virtual RDM
 - VMware
 - vSphere
-title: VMware vSphere Physical and Virtual RDM
+Title: VMware vSphere Physical and Virtual RDM
 url: /BrettsITBlog/2016/11/vmware-vsphere-physical-and-virtual-rdm/
 ---
 

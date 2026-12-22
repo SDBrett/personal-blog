@@ -9,7 +9,7 @@ image: /assets/images/operator_logo_sdk_color.svg
 tags:
 - Kubernetes
 - Operators
-title: Operator SDK Part 1
+Title: Operator SDK Part 1
 versions:
 - software: Kubernetes
   versions:
@@ -101,29 +101,29 @@ spec:
   version: v1alpha1
   validation: 
     openAPIV3Schema:
-      description: Vault is the Schema for the vaults API
+      Description: Vault is the Schema for the vaults API
       properties:
         apiVersion:
-          description: 'APIVersion defines the versioned schema of this representation
+          Description: 'APIVersion defines the versioned schema of this representation
             of an object. Servers should convert recognized schemas to the latest
             internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
           type: string
         kind:
-          description: 'Kind is a string value representing the REST resource this
+          Description: 'Kind is a string value representing the REST resource this
             object represents. Servers may infer this from the endpoint the client
             submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
           type: string
         metadata:
           type: object
         spec:
-          description: Spec defines the desired state of Vault
+          Description: Spec defines the desired state of Vault
           type: object
           x-kubernetes-preserve-unknown-fields: true
           properties:
             targetNamespace:
               type: string
         status:
-          description: Status defines the observed state of Vault
+          Description: Status defines the observed state of Vault
           type: object
           x-kubernetes-preserve-unknown-fields: true
       type: object
@@ -154,25 +154,25 @@ spec:
     status: {}
   validation:
     openAPIV3Schema:
-      description: Vault is the Schema for the vaults API
+      Description: Vault is the Schema for the vaults API
       properties:
         apiVersion:
-          description: 'APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
+          Description: 'APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
           type: string
         kind:
-          description: 'Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
+          Description: 'Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
           type: string
         metadata:
           type: object
         spec:
-          description: Spec defines the desired state of Vault
+          Description: Spec defines the desired state of Vault
           properties:
             targetNamespace:
               type: string
           type: object
           x-kubernetes-preserve-unknown-fields: true
         status:
-          description: Status defines the observed state of Vault
+          Description: Status defines the observed state of Vault
           type: object
           x-kubernetes-preserve-unknown-fields: true
       type: object
@@ -272,28 +272,28 @@ spec:
   - name: v1alpha1
     schema:
       openAPIV3Schema:
-        description: Vaults is the Schema for the vaults API
+        Description: Vaults is the Schema for the vaults API
         properties:
           apiVersion:
-            description: 'APIVersion defines the versioned schema of this representation
+            Description: 'APIVersion defines the versioned schema of this representation
               of an object. Servers should convert recognized schemas to the latest
               internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
             type: string
           kind:
-            description: 'Kind is a string value representing the REST resource this
+            Description: 'Kind is a string value representing the REST resource this
               object represents. Servers may infer this from the endpoint the client
               submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
             type: string
           metadata:
             type: object
           spec:
-            description: VaultsSpec defines the desired state of Vaults
+            Description: VaultsSpec defines the desired state of Vaults
             properties:
               targetNamespace:
                 type: string
             type: object
           status:
-            description: VaultsStatus defines the observed state of Vaults
+            Description: VaultsStatus defines the observed state of Vaults
             type: object
         type: object
     served: true

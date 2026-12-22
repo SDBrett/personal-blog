@@ -7,7 +7,7 @@ id: 320
 tags:
 - Microsoft
 - Windows
-title: MS Local Administrator Password Solution. Part 2
+Title: MS Local Administrator Password Solution. Part 2
 url: /BrettsITBlog/2016/08/ms-local-administrator-password-solution-part-2/
 ---
 In [part 1](https://sdbrett.com/BrettsITBlog/2016/06/ms-local-administrator-password-solution-part-1/), we looked at making the necessary changes to AD for LAPS, from extended the schema to modifying the object attribute security.

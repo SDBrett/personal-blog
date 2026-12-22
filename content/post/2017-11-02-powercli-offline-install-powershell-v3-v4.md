@@ -7,7 +7,7 @@ tags:
 - PowerCLI
 - PowerShell
 - VMware
-title: 'PowerCLI: Offline install PowerShell v3 and v4'
+Title: 'PowerCLI: Offline install PowerShell v3 and v4'
 url: /BrettsITBlog/2017/11/powercli-offline-install-powershell-v3-v4/
 ---
 

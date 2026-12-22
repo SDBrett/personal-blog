@@ -7,7 +7,7 @@ tags:
 - API
 - Python
 - Cloud
-title: 'Python: Getting Started with HTTP Requests'
+Title: 'Python: Getting Started with HTTP Requests'
 url: /BrettsITBlog/2017/02/python-http-requests/
 ---
 

@@ -5,7 +5,7 @@ categories:
 date: "2017-05-13T10:58:21Z"
 tags:
 - Vertiv
-title: 'Vertiv: UPS Discussion'
+Title: 'Vertiv: UPS Discussion'
 url: /BrettsITBlog/2017/05/vertiv-ups/
 ---
 

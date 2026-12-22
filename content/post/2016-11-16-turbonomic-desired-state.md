@@ -9,7 +9,7 @@ id: 490
 tags:
 - Operations Management
 - Turbonomic
-title: 'Turbonomic Intro: Desired State and Virtual Market Place'
+Title: 'Turbonomic Intro: Desired State and Virtual Market Place'
 url: /BrettsITBlog/2016/11/turbonomic-desired-state/
 ---
 Turbonomic is an operations management platform, built on a rich set of APIs. It has the capability to connect to many different systems and gather  extensive datasets.

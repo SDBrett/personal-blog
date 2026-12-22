@@ -4,7 +4,7 @@ categories:
 - Reviews
 date: "2016-07-31T09:43:45Z"
 id: 310
-title: A quick first look at the Dell FX2
+Title: A quick first look at the Dell FX2
 url: /BrettsITBlog/2016/07/a-quick-first-look-at-the-dell-fx2/
 ---
 Recently, I had the chance to look at a Dell FX2 and from the time I got to spend on it, I was quite impressed. Time spend on this bit of kit wasn';t as long as I would have liked. It turned out the storage options didn';t suit the client needs.

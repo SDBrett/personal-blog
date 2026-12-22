@@ -4,7 +4,7 @@ categories:
 - Vmware
 date: "2015-01-22T21:49:20Z"
 id: 26
-title: Initial Setup of SSO
+Title: Initial Setup of SSO
 url: /BrettsITBlog/2015/01/initial-setup-of-sso/
 ---
 SSO is an integral part of providing access rights to your Vcentre server. You can assign permissions to people based on their user account, group memberships and link it with various authentication methods.

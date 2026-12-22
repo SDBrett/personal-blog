@@ -8,7 +8,7 @@ date: "2016-10-28T12:10:22Z"
 id: 400
 tags:
 - Vmware
-title: VCP6-NV Failed
+Title: VCP6-NV Failed
 url: /BrettsITBlog/2016/10/vcp6-nv-failed/
 ---
 Today I took a shot at the VCP6-NV exam. Leading up to the exam I was feeling good. Through my head, I could run through packet flows, the security types. I knew how to put the pieces together and make NSX work. Even could recall those trivia details that after an exam we always just end up googling when building a design.

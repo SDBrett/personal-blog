@@ -6,7 +6,7 @@ date: "2016-10-21T09:30:46Z"
 id: 374
 tags:
 - Vmware
-title: NSX Network and Security Functions and Services
+Title: NSX Network and Security Functions and Services
 url: /BrettsITBlog/2016/10/nsx-network-and-security-functions-and-services/
 ---
 

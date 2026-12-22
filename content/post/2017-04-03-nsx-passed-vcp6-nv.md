@@ -6,7 +6,7 @@ date: "2017-04-03T09:17:35Z"
 tags:
 - NSX
 - VMware
-title: 'NSX: Passed VCP6-NV'
+Title: 'NSX: Passed VCP6-NV'
 url: /BrettsITBlog/2017/04/nsx-passed-vcp6-nv/
 ---
 

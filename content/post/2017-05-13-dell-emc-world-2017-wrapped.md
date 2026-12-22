@@ -6,7 +6,7 @@ date: "2017-05-13T10:12:10Z"
 tags:
 - Community
 - vBrownBag
-title: 'Dell EMC World 2017: All wrapped up'
+Title: 'Dell EMC World 2017: All wrapped up'
 url: /BrettsITBlog/2017/05/dell-emc-world-2017-wrapped/
 ---
 

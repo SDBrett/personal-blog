@@ -3,12 +3,12 @@ author: Brett Johnson
 categories:
 - UCSMSDK
 date: "2018-05-10T00:00:00Z"
-description: Configuring NTP settings with UCSMSDK
+Description: Configuring NTP settings with UCSMSDK
 tags:
 - Python
 - Cisco
 - UCS
-title: Configuring NTP with UCSMSDK
+Title: Configuring NTP with UCSMSDK
 ---
 
 Correct and consistent NTP configuration is vital for the health and monitoring of a datacenter. Many systems default to getting time from underlying components, such as BIOS. This makes ensuring correct configuration from the ground up important for the systems higher in the dependancy chain.

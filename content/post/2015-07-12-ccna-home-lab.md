@@ -4,7 +4,7 @@ categories:
 - CCNA
 date: "2015-07-12T22:22:06Z"
 id: 51
-title: CCNA Home LAB
+Title: CCNA Home LAB
 url: /BrettsITBlog/2015/07/ccna-home-lab/
 ---
 During my study for my VCP5-DCV certification I found that having a home lab was a huge asset in terms of being able to get a better understanding of the subject matter. Now that I am working towards my CCNA Routing and Switch I feel this will be the case once again.

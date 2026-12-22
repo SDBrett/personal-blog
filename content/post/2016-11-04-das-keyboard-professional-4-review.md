@@ -10,7 +10,7 @@ image: /wp-content/uploads/2016/11/daskeyboard-4-professional-front-view.jpg
 tags:
 - Das Keyboard
 - Das Keyboard professional 4
-title: Das Keyboard Professional 4 Review
+Title: Das Keyboard Professional 4 Review
 url: /BrettsITBlog/2016/11/das-keyboard-professional-4-review/
 ---
 

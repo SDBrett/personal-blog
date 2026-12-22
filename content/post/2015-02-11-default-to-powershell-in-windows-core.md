@@ -6,7 +6,7 @@ date: "2015-02-11T04:46:37Z"
 id: 48
 tags:
 - Server 2012
-title: Default to PowerShell in Windows Core
+Title: Default to PowerShell in Windows Core
 url: /BrettsITBlog/2015/02/default-to-powershell-in-windows-core/
 ---
 One of the big pushes in Server 2012 is the use a Server Core installation instead of the full GUI install. Microsoft have put a lot of effort into encouraging administrators to use PowerShell as a core tool for day to day administration of servers, which is why is seems a bit strange that a Server Core installation boots to a traditional command prompt instead of a PowerShell prompt.

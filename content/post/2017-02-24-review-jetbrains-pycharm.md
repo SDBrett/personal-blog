@@ -8,7 +8,7 @@ tags:
 - Pycharm
 - Python
 - Reviews
-title: 'Review: JetBrains PyCharm'
+Title: 'Review: JetBrains PyCharm'
 url: /BrettsITBlog/2017/02/review-jetbrains-pycharm/
 ---
 

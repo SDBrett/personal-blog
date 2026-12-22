@@ -10,7 +10,7 @@ tags:
 - Automation
 - Chef
 - Inspec
-title: vRA Hardening Check
+Title: vRA Hardening Check
 ---
 
 ![vRA Logo](/assets/images/vRA-Product-Icon-Mac_0-150x150.png)

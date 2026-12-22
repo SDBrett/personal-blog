@@ -11,7 +11,7 @@ tags:
 - Hybrid Cloud
 - Microservices
 - SDDC
-title: 'Cloud Considerations: Application Architecture'
+Title: 'Cloud Considerations: Application Architecture'
 url: /BrettsITBlog/2016/11/cloud-considerations-application-architecture/
 ---
 

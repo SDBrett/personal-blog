@@ -7,7 +7,7 @@ date: "2020-10-30T08:14:34+11:00"
 image: /assets/images/RedHat.svg
 tags:
 - Career
-title: First Week and Red Hat
+Title: First Week and Red Hat
 versions: null
 
 ---

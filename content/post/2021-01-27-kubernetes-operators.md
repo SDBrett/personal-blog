@@ -9,7 +9,7 @@ image: /assets/images/control-loop.svg
 tags:
 - Kubernetes
 - Operators
-title: Introduction to Kubernetes Operators
+Title: Introduction to Kubernetes Operators
 versions:
 - software: Kubernetes
   versions:

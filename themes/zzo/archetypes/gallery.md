@@ -1,7 +1,7 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
+Title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
-description: 
+Description: 
 type: gallery
 mode: at-once # at-once or one-by-one
 tags:

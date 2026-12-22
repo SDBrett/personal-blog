@@ -3,12 +3,12 @@ author: Brett Johnson
 categories:
 - UCSMSDK
 date: "2018-03-23T00:00:00Z"
-description: First look at the Python SDK for USC Manager
+Description: First look at the Python SDK for USC Manager
 tags:
 - Python
 - Cisco
 - UCS
-title: Intro to UCSMSDK
+Title: Intro to UCSMSDK
 ---
 
 Cisco UCSMSDK Intro

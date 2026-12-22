@@ -9,7 +9,7 @@ tags:
 - VMware
 - vRA
 - vRO
-title: 'Chef: vRA – Assigning Node Environment Using Custom Properties'
+Title: 'Chef: vRA – Assigning Node Environment Using Custom Properties'
 url: /BrettsITBlog/2017/10/chef-vra-assigning-node-environment-using-custom-properties/
 ---
 

@@ -6,7 +6,7 @@ date: "2019-11-27T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Namespace LimitRange
+Title: Namespace LimitRange
 versions:
 - software: Kubernetes
   versions:

@@ -12,7 +12,7 @@ tags:
 - Automation
 - Python
 - Scripting
-title: 'Python: Parsing values from API Response'
+Title: 'Python: Parsing values from API Response'
 url: /BrettsITBlog/2017/01/python-parsing-values-from-api-response/
 ---
 

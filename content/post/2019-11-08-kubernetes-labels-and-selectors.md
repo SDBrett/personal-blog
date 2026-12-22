@@ -6,7 +6,7 @@ date: "2019-11-08T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes, Labels and Selectors
+Title: Kubernetes, Labels and Selectors
 versions:
 - software: Kubernetes
   versions:

@@ -453,9 +453,9 @@ commento = false
 content/gallery/anygalleryname/index.md
 
 ---
-title: "{{ replace .Name "-" " " | title }}"
+Title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
-description: 
+Description: 
 type: gallery
 mode: one-by-one # at-once or one-by-one
 tags:
@@ -519,9 +519,9 @@ root
 
 ```yaml
 ---
-title: "Contact"
+Title: "Contact"
 date: 2019-12-17T23:58:33+09:00
-description: Contact page
+Description: Contact page
 type: contact
 service: formspree
 formId: "your@email.com"
@@ -549,9 +549,9 @@ Talks 페이지는 아카이브 페이지와 유사한 UI의 페이지입니다.
 
 ```yaml
 ---
-title: "Talks"
+Title: "Talks"
 date: 2019-12-30T11:14:14+09:00
-description: Talks Page
+Description: Talks Page
 titleWrap: wrap # wrap, nowrap
 ---
 ```
@@ -562,10 +562,10 @@ root/content/talks/myLinks.md
 
 ```yaml
 ---
-title: "My Awesome links"
+Title: "My Awesome links"
 date: 2019-12-31T00:04:50+09:00
 publishDate: 2019-12-31
-description:
+Description:
 tags:
 -
 series:
@@ -601,7 +601,7 @@ root/config/_default/menus.en.toml file
 
     ```yaml
     ---
-    title:
+    Title:
     date:
     publishDate: 2020-02-20
     ...
@@ -617,9 +617,9 @@ Showcase 페이지는 프로젝트를 전시하는 페이지 입니다. 페이�
 
 ```yaml
 ---
-title: "Showcase overview" # For SEO
+Title: "Showcase overview" # For SEO
 date: 2020-01-19T15:43:38+09:00
-description: My portfolio, repos, works overview page # For SEO
+Description: My portfolio, repos, works overview page # For SEO
 enableBio: true # Set to false if you want to hide the bio component.
 ---
 ```
@@ -628,9 +628,9 @@ enableBio: true # Set to false if you want to hide the bio component.
 
 ```yaml
 ---
-title: "Hugo" # section name
+Title: "Hugo" # section name
 date: 2020-01-19T21:04:11+09:00
-description: Hugo theme collection # For SEO
+Description: Hugo theme collection # For SEO
 category: theme # meta info appeared on a card bottom side. category in category
 enableBio: true
 ---
@@ -642,9 +642,9 @@ enableBio: true
 
 ```yaml
 ---
-title: "My Awesome Project" # apperared on a card component
+Title: "My Awesome Project" # apperared on a card component
 date: 2020-01-19T21:13:42+09:00
-description: Hello world! This is my awesome project! # apperared on a card component
+Description: Hello world! This is my awesome project! # apperared on a card component
 weight: 1 # card ordering
 link: https://github.com/zzossig/hugo-theme-zzo
 repo: https://github.com/zzossig/hugo-theme-zzo
@@ -824,9 +824,9 @@ header:
     paddingX: 50
     paddingY: 0
     align: center
-    title:
+    Title:
       - HUGO
-    subtitle:
+    subTitle:
       - The world’s fastest framework for building websites
     titleColor: # #123456, red
     titleShadow: false
@@ -834,7 +834,7 @@ header:
     subtitleColor: # #123456, red
     subtitleCursive: false
     subtitleFontSize: 16
-    spaceBetweenTitleSubtitle: 20
+    spaceBetweenTitleSubTitle: 20
   
   - type: img
     imageSrc: images/header/background.jpg # your image file path: root/static/images/header/background.jpg
@@ -845,9 +845,9 @@ header:
     paddingX: 50
     paddingY: 0
     align: center
-    title:
+    Title:
       -
-    subtitle:
+    subTitle:
       -
     titleColor:
     titleShadow: false
@@ -855,7 +855,7 @@ header:
     subtitleColor:
     subtitleCursive: false
     subtitleFontSize: 16
-    spaceBetweenTitleSubtitle: 20
+    spaceBetweenTitleSubTitle: 20
 
   - type: slide
     height: 235
@@ -875,13 +875,13 @@ header:
         imageSize: cover
         imageRepeat: no-repeat
         imagePosition: center
-        title:
+        Title:
           - header title1
-        subtitle:
+        subTitle:
           - header subtitle1
         titleFontSize: 44
         subtitleFontSize: 16
-        spaceBetweenTitleSubtitle: 20
+        spaceBetweenTitleSubTitle: 20
 
       - paddingX: 50
         paddingY: 0
@@ -890,13 +890,13 @@ header:
         imageSize: cover
         imageRepeat: no-repeat
         imagePosition: center
-        title:
+        Title:
           - header title2
-        subtitle:
+        subTitle:
           - header subtitle2
         titleFontSize: 44
         subtitleFontSize: 16
-        spaceBetweenTitleSubtitle: 20
+        spaceBetweenTitleSubTitle: 20
 
       - paddingX: 50
         paddingY: 0
@@ -905,13 +905,13 @@ header:
         imageSize: cover
         imageRepeat: no-repeat
         imagePosition: center
-        title:
+        Title:
           - header title3
-        subtitle:
+        subTitle:
           - header subtitle3
         titleFontSize: 44
         subtitleFontSize: 16
-        spaceBetweenTitleSubtitle: 20
+        spaceBetweenTitleSubTitle: 20
 ---
 ```
 
@@ -1021,7 +1021,7 @@ root/static 폴더에 파비콘을 넣어서 테마의 favicon을 overriding 하
 
 ```yaml
 ---
-title:
+Title:
 ...
 author: # author name
 authorEmoji: 🤖 # emoji for subtitle, summary meta data
@@ -1054,7 +1054,7 @@ socialOptions: # override params.toml file socialOptions
 
 ```bash
 ---
-title: "{{ replace .Name "-" " " | title }}"
+Title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
 ...
 libraries:

@@ -8,7 +8,7 @@ date: "2016-11-03T23:33:05Z"
 id: 405
 tags:
 - Vmware
-title: 'NSX: IPsec VPN'
+Title: 'NSX: IPsec VPN'
 url: /BrettsITBlog/2016/11/nsx-ipsec-vpn/
 ---
 The NSX Edge can be configured to provide site-to-site VPN connectivity using IPsec. If you';re not familiar with IPsec, I suggest having a read up on that first. As IPsec is a standard, information already published will be transferable.

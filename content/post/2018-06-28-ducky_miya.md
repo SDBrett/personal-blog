@@ -3,13 +3,13 @@ author: Brett Johnson
 categories:
 - Review
 date: "2018-06-28T00:00:00Z"
-description: Ducky Miya Mini Pro Panda review
+Description: Ducky Miya Mini Pro Panda review
 image: /assets/images/ducky-panda-keyboard.png
 tags:
 - Keyboard
 - Review
 - Ducky
-title: Enter the Panda
+Title: Enter the Panda
 ---
 
 [![Keyboard](/assets/images/ducky-panda-keyboard.png)]({{site.url}}/assets/images/ducky-panda-keyboard.png)

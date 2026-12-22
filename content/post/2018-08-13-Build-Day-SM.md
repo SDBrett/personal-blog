@@ -10,7 +10,7 @@ tags:
 - Opinion
 - vBrownBag
 - Supermicro
-title: Build Day Live! Supermicro - Big Twin
+Title: Build Day Live! Supermicro - Big Twin
 ---
 
 The Build Day Live! for Supermicro where they built and configured a vSAN cluster on a Supermicro BigTwin.

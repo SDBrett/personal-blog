@@ -12,7 +12,7 @@ tags:
 - Palo Alto
 - Security
 - Traps
-title: Palo Alto Networks Traps Forensic Folder Anon Upload
+Title: Palo Alto Networks Traps Forensic Folder Anon Upload
 url: /BrettsITBlog/2017/01/palo-alto-networks-traps-forensic-folder-anon-upload/
 ---
 

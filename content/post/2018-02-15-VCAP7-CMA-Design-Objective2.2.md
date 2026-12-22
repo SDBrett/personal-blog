@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2018-02-15T00:00:00Z"
-description: Map Service Dependencies
+Description: Map Service Dependencies
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 2.2
+Title: VCAP7-CMA Objective 2.2
 ---
 
 Mapping service dependencies highlights internal and external communication requirements as well as improves the ability to troubleshoot effectively.

@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2018-01-16T00:00:00Z"
-description: Map Business Requirements to the Logical Design
+Description: Map Business Requirements to the Logical Design
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 2.1
+Title: VCAP7-CMA Objective 2.1
 ---
 
 With your conceptual design accepted, you now need to create a logical design. This will create a map between requirements and components / services.

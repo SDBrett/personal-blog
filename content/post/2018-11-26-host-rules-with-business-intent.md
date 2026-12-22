@@ -7,7 +7,7 @@ date: "2018-11-26T00:00:00Z"
 tags:
 - VMware
 - vROPS
-title: Host rules with Business Intent
+Title: Host rules with Business Intent
 ---
 
 vROPS 7.0 launched with a feature called Business Intent which controls workload placement based on vSphere tags [Announcement](https://blogs.vmware.com/management/2018/08/whats-new-in-vrealize-operations-7-0.html). This feature tackles several use cases one being controlling the host placement of workloads which have physical licencing requirements.

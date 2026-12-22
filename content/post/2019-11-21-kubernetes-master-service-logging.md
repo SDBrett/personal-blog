@@ -6,7 +6,7 @@ date: "2019-11-21T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes, Master Service Logging
+Title: Kubernetes, Master Service Logging
 versions:
 - software: Kubernetes
   versions:

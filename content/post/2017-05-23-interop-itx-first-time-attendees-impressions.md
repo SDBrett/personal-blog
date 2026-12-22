@@ -5,7 +5,7 @@ categories:
 date: "2017-05-23T20:40:23Z"
 tags:
 - Interop ITX
-title: 'Interop ITX: First time attendees impressions'
+Title: 'Interop ITX: First time attendees impressions'
 url: /BrettsITBlog/2017/05/interop-itx-first-time-attendees-impressions/
 ---
 

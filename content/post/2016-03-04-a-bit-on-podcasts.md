@@ -4,7 +4,7 @@ categories:
 - Uncategorized
 date: "2016-03-04T12:43:13Z"
 id: 183
-title: A bit on podcasts
+Title: A bit on podcasts
 url: /BrettsITBlog/2016/03/a-bit-on-podcasts/
 ---
 For a while now I';ve taken to listening to podcasts during my commute to and from work. Podcasts have become my primary source of audio in the car for two main reasons; I have to pay attention to what is being said so it helps to take my mind off of the traffic and also I was finding it difficult to stay up to date with IT news etc.

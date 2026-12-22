@@ -7,7 +7,7 @@ date: "2022-08-01"
 image: /assets/images/Apache_kafka_logo.svg
 tags:
 - Kafka
-title: Kafka Listeners
+Title: Kafka Listeners
 versions:
 - software: Kafka
   versions:

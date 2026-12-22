@@ -11,7 +11,7 @@ tags:
 - Data Gravity
 - Hybrid Cloud
 - SDDC
-title: 'Cloud Considerations: Data Gravity'
+Title: 'Cloud Considerations: Data Gravity'
 url: /BrettsITBlog/2016/11/cloud-considerations-data-gravity/
 ---
 

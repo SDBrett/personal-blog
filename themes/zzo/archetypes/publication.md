@@ -1,8 +1,8 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
-shorttitle:
+Title: "{{ replace .Name "-" " " | title }}"
+shortTitle:
 date: {{ .Date }}
-description: 
+Description: 
 type: publication
 authors: []
 publication:

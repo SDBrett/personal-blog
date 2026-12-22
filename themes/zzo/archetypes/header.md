@@ -5,10 +5,10 @@ header:
     paddingX: 50
     paddingY: 0
     align: left
-    title:
+    Title:
       - header title1
       - header title2
-    subtitle:
+    subTitle:
       - header subtitle1
       - header subtitle2
     titleColor: 
@@ -17,7 +17,7 @@ header:
     subtitleColor:
     subtitleCursive: false
     subtitleFontSize: 16
-    spaceBetweenTitleSubtitle: 20
+    spaceBetweenTitleSubTitle: 20
   
   - type: img
     image: images/header/background.png
@@ -25,10 +25,10 @@ header:
     paddingX: 50
     paddingY: 0
     align: center
-    title:
+    Title:
       - header title1
       - header title2
-    subtitle:
+    subTitle:
       - header subtitle1
       - header subtitle2
     titleColor: 
@@ -37,7 +37,7 @@ header:
     subtitleColor: 
     subtitleCursive: false
     subtitleFontSize: 16
-    spaceBetweenTitleSubtitle: 20
+    spaceBetweenTitleSubTitle: 20
 
   - type: slide
     height: 235
@@ -54,35 +54,35 @@ header:
         paddingY: 0
         align: left
         image: images/header/background.png
-        title:
+        Title:
           - header title1
-        subtitle:
+        subTitle:
           - header subtitle1
         titleFontSize: 44
         subtitleFontSize: 16
-        spaceBetweenTitleSubtitle: 20
+        spaceBetweenTitleSubTitle: 20
 
       - paddingX: 50
         paddingY: 0
         align: center
         image: images/header/background.png
-        title:
+        Title:
           - header title2
-        subtitle:
+        subTitle:
           - header subtitle2
         titleFontSize: 44
         subtitleFontSize: 16
-        spaceBetweenTitleSubtitle: 20
+        spaceBetweenTitleSubTitle: 20
 
       - paddingX: 50
         paddingY: 0
         align: right
         image: images/header/background.png
-        title:
+        Title:
           - header title3
-        subtitle:
+        subTitle:
           - header subtitle3
         titleFontSize: 44
         subtitleFontSize: 16
-        spaceBetweenTitleSubtitle: 20
+        spaceBetweenTitleSubTitle: 20
 ---

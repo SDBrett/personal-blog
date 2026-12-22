@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2019-06-12T00:00:00Z"
-description: Build Performance Requirements into the Logical Design
+Description: Build Performance Requirements into the Logical Design
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 2.5
+Title: VCAP7-CMA Objective 2.5
 ---
 
 Performance requirements play a significant role in the architecture and configuration of a vRA design. Understanding the capacity limits and functions of each component within the vRA solution will help you design a suitable architecture to meet the clients needs. It can be challenging to understand the expected load if you're working with a client who is new to automation; thankfully, it is quite easy to add another component as demand increases.

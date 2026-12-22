@@ -5,7 +5,7 @@ categories:
 date: "2017-03-21T21:46:32Z"
 tags:
 - Python
-title: 'Python: Parsing API XML Response Data'
+Title: 'Python: Parsing API XML Response Data'
 url: /BrettsITBlog/2017/03/python-parsing-api-xml-response-data/
 ---
 

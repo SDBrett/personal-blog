@@ -4,7 +4,7 @@ categories:
 - Career
 date: "2016-02-29T20:01:23Z"
 id: 178
-title: Working in SMB Space
+Title: Working in SMB Space
 url: /BrettsITBlog/2016/02/working-in-smb-space/
 ---
 One thing I have been hearing a bit of recently is that doing a task at small scale is easier than at large scale. This simply isn';t true, though it';s not harder either. Both small and large scale problems have their limitations and difficulties. While not unique to SMB, budget constraints have a huge impact, spending enough to keep it running and stopping there is pretty common.

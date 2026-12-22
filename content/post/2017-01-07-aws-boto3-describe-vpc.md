@@ -14,7 +14,7 @@ tags:
 - Cloud
 - Python
 - Script
-title: 'AWS Boto3: Using Boto3 to Describe VPC'
+Title: 'AWS Boto3: Using Boto3 to Describe VPC'
 url: /BrettsITBlog/2017/01/aws-boto3-describe-vpc/
 ---
 

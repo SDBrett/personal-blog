@@ -6,7 +6,7 @@ date: "2017-05-29T21:31:53Z"
 tags:
 - Cumulus
 - Networking
-title: 'Cumulus Linux: Network changes with a CICD pipeline'
+Title: 'Cumulus Linux: Network changes with a CICD pipeline'
 url: /BrettsITBlog/2017/05/cumulus-linux-network-changes-cicd-pipeline/
 ---
 

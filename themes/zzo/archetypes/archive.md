@@ -1,7 +1,7 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
+Title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
 type: archive
-description:
+Description:
 titleWrap: wrap # wrap, noWrap
 ---

@@ -9,7 +9,7 @@ id: 503
 tags:
 - NSX
 - VMware
-title: NSX Layer2 Security
+Title: NSX Layer2 Security
 url: /BrettsITBlog/2016/11/nsx-layer2-security/
 ---
 

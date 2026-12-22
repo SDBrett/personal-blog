@@ -4,7 +4,7 @@ categories:
 - Vmware
 date: "2016-07-24T08:49:26Z"
 id: 307
-title: VMware Hands on Labs for testing
+Title: VMware Hands on Labs for testing
 url: /BrettsITBlog/2016/07/vmware-hands-on-labs-for-testing/
 ---
 VMwares Hands on Labs (HOL) are a great way to explore products and features, without needing to have your own lab. When you launch a lab, the environment is spun up, when you exit  it is torn down. An entire lab is built in a built in a matter of minutes, sometimes less.

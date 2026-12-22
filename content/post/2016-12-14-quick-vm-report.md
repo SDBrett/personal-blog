@@ -12,7 +12,7 @@ tags:
 - Script
 - VMware
 - vSphere
-title: Quick VM Report with PowerCLI
+Title: Quick VM Report with PowerCLI
 url: /BrettsITBlog/2016/12/quick-vm-report/
 ---
 

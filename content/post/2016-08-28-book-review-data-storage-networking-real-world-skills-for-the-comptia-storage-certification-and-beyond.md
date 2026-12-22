@@ -8,7 +8,7 @@ tags:
 - Storage
 - Study Guide
 - technology
-title: 'Book Review: Data Storage Networking: Real World Skills for the CompTIA Storage+
+Title: 'Book Review: Data Storage Networking: Real World Skills for the CompTIA Storage+
   Certification and Beyond'
 url: /BrettsITBlog/2016/08/book-review-data-storage-networking-real-world-skills-for-the-comptia-storage-certification-and-beyond/
 ---

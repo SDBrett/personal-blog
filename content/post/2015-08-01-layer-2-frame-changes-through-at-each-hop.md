@@ -6,7 +6,7 @@ date: "2015-08-01T19:11:40Z"
 id: 69
 tags:
 - Cisco
-title: Layer 2 Frame changes through at each hop
+Title: Layer 2 Frame changes through at each hop
 url: /BrettsITBlog/2015/08/layer-2-frame-changes-through-at-each-hop/
 ---
 I enjoy building test environments to help cement the concepts I read about.

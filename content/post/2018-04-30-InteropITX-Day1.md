@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - InteropITX
 date: "2018-04-30T00:00:00Z"
-description: Wrap up of day 1
+Description: Wrap up of day 1
 tags:
 - Community
 - InteropITX
-title: Interop ITX 2018 Day1
+Title: Interop ITX 2018 Day1
 ---
 
 Whoooo it's InteropITX time again!!!!

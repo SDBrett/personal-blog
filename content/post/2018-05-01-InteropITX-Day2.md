@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - InteropITX
 date: "2018-05-01T00:00:00Z"
-description: Wrap up of day 2
+Description: Wrap up of day 2
 tags:
 - Community
 - InteropITX
-title: Interop ITX 2018 Day2
+Title: Interop ITX 2018 Day2
 ---
 
 #### #vFit

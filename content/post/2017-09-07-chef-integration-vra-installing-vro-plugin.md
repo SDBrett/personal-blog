@@ -9,7 +9,7 @@ tags:
 - VMware
 - vRA
 - vRO
-title: 'CHEF: Integration with vRA, installing the vRO plugin'
+Title: 'CHEF: Integration with vRA, installing the vRO plugin'
 url: /BrettsITBlog/2017/09/chef-integration-vra-installing-vro-plugin/
 ---
 

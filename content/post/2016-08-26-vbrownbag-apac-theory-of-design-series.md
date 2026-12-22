@@ -10,7 +10,7 @@ tags:
 - Vmware
 - vBB Presenters
 - Windows
-title: '#vBrownBag APAC Theory of Design Series'
+Title: '#vBrownBag APAC Theory of Design Series'
 url: /BrettsITBlog/2016/08/vbrownbag-apac-theory-of-design-series/
 ---
 Theory of Design is a new series for the vBrownBag APAC podcast. Intended to take a vendor agnostic look at design practices and principals. The series will provide the tools needed to assess, build and communicate solutions regardless of the vendor or product classification.

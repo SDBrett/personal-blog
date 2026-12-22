@@ -9,7 +9,7 @@ id: 387
 tags:
 - SDN
 - Vmware
-title: NSX Logical Router
+Title: NSX Logical Router
 url: /BrettsITBlog/2016/10/nsx-logical-router/
 ---
 The Logical Router (Distributed Logical Router) is installed on ESXi hosts as a VIB by the NSX manager during host preparation. The installation does not require any interruption to ESXi hosts. Removal of the VIB does require a host restart though.

@@ -4,7 +4,7 @@ categories:
 - vBrownBag
 date: "2016-05-16T19:27:24Z"
 id: 249
-title: OpenStack Austin 2016
+Title: OpenStack Austin 2016
 url: /BrettsITBlog/2016/05/openstack-austin-2016/
 ---
 A couple of weeks ago I had the privilege of being able to help vBrownBag produce 106 technical videos over a 4 day period. During the week of OpenStack summit, I was lucky enough to work with some exceptional people, meet old and new friends from the community and all in all have an amazing time.

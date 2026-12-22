@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - Blogging
 date: "2018-05-24T00:00:00Z"
-description: Experiences moving from WordPress to Jekyll
+Description: Experiences moving from WordPress to Jekyll
 image: /assets/images/jekyll-logo.png
 tags:
 - Community
-title: The Move To Jekyll
+Title: The Move To Jekyll
 ---
 
 ![Jekyll Logo](/assets/images/jekyll-logo.png)

@@ -6,7 +6,7 @@ date: "2019-11-20T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes, Static Pods
+Title: Kubernetes, Static Pods
 versions:
 - software: Kubernetes
   versions:

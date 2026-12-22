@@ -6,7 +6,7 @@ date: "2019-10-04T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes, BYO workflows for efficent administration
+Title: Kubernetes, BYO workflows for efficent administration
 versions:
 - software: Kubernetes
   versions:

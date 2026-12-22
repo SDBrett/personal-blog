@@ -9,7 +9,7 @@ image: /assets/images/operator_logo_framework_color.svg
 tags:
 - Kubernetes
 - Operators
-title: Kubernetes Operator Framework
+Title: Kubernetes Operator Framework
 versions:
 - software: Kubernetes
   versions:

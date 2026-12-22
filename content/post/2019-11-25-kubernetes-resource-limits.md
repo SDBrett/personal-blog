@@ -6,7 +6,7 @@ date: "2019-11-25T00:00:00Z"
 image: /assets/images/Kubernetes_logo.svg
 tags:
 - Kubernetes
-title: Kubernetes, Container Resource Requests and Limits
+Title: Kubernetes, Container Resource Requests and Limits
 versions:
 - software: Kubernetes
   versions:

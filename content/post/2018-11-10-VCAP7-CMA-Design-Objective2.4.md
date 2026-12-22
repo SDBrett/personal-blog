@@ -3,11 +3,11 @@ author: Brett Johnson
 categories:
 - VCAP7-CMA-Design
 date: "2018-11-10T00:00:00Z"
-description: Build Manageability Requirements into the Logical Design
+Description: Build Manageability Requirements into the Logical Design
 tags:
 - VMware
 - vRA
-title: VCAP7-CMA Objective 2.4
+Title: VCAP7-CMA Objective 2.4
 ---
 
 Manageability requirements cover monitoring and maintaining a solution from both complexity and capability perspective. 

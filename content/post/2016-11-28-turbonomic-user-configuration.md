@@ -10,7 +10,7 @@ image: /wp-content/uploads/2016/11/turbonomic-black.png
 tags:
 - Guide
 - Turbonomic
-title: 'Turbonomic: User Configuration'
+Title: 'Turbonomic: User Configuration'
 url: /BrettsITBlog/2016/11/turbonomic-user-configuration/
 ---
 

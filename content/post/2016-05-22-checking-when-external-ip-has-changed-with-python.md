@@ -4,7 +4,7 @@ categories:
 - Python
 date: "2016-05-22T18:01:49Z"
 id: 282
-title: Checking when external IP has changed with Python
+Title: Checking when external IP has changed with Python
 url: /BrettsITBlog/2016/05/checking-when-external-ip-has-changed-with-python/
 ---
 This is an exercise I thought of on the drive home from work. Just a task to help give context to the concepts I have been learning.

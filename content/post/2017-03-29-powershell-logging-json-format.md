@@ -6,7 +6,7 @@ date: "2017-03-29T12:57:56Z"
 tags:
 - Microsoft
 - PowerShell
-title: 'PowerShell: Logging in JSON format'
+Title: 'PowerShell: Logging in JSON format'
 url: /BrettsITBlog/2017/03/powershell-logging-json-format/
 ---
 

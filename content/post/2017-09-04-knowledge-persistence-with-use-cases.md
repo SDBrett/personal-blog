@@ -5,7 +5,7 @@ categories:
 date: "2017-09-04T20:36:49Z"
 tags:
 - Study
-title: 'Study: Knowledge Persistence with Use Cases'
+Title: 'Study: Knowledge Persistence with Use Cases'
 url: /BrettsITBlog/2017/09/knowledge-persistence-with-use-cases/
 ---
 

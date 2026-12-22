@@ -1,7 +1,7 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
+Title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
-description: 
+Description: 
 type: resume
 enableToc: false
 header:
@@ -16,19 +16,19 @@ header:
     website: 
     addr: 
 items:
-  - title: 
+  - Title: 
     sections:
-      - title: 
-        subtitle: 
+      - Title: 
+        subTitle: 
         startDate: 
         endDateText: 
         endDate: 
         contents: | 
         
-  - title: 
+  - Title: 
     sections:
-      - title: 
-        subtitle: 
+      - Title: 
+        subTitle: 
         startDate: 
         endDateText: 
         endDate: 

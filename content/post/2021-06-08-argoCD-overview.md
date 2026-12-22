@@ -8,7 +8,7 @@ image: /assets/images/argo-horizontal-color.svg
 tags:
 - Kubernetes
 - ArgoCD
-title: ArgoCD - An overview
+Title: ArgoCD - An overview
 versions:
 - software: Kubernetes
   versions:

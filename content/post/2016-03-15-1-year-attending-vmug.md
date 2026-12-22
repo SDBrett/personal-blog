@@ -6,7 +6,7 @@ date: "2016-03-15T20:18:43Z"
 id: 194
 tags:
 - Vmware
-title: 1 year attending VMUG
+Title: 1 year attending VMUG
 url: /BrettsITBlog/2016/03/1-year-attending-vmug/
 ---
 

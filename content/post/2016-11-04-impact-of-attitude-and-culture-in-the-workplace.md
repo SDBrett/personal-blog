@@ -6,7 +6,7 @@ categories:
 - Career
 date: "2016-11-04T06:31:38Z"
 id: 443
-title: Impact of attitude and culture in the workplace
+Title: Impact of attitude and culture in the workplace
 url: /BrettsITBlog/2016/11/impact-of-attitude-and-culture-in-the-workplace/
 ---
 

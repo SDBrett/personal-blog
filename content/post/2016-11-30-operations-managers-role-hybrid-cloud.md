@@ -11,7 +11,7 @@ tags:
 - Hybrid Cloud
 - Operations Management
 - SDDC
-title: Operations Managers Role in Hybrid Cloud
+Title: Operations Managers Role in Hybrid Cloud
 url: /BrettsITBlog/2016/11/operations-managers-role-hybrid-cloud/
 ---
 #### Operations managers

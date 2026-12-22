@@ -3,13 +3,13 @@ author: Brett Johnson
 categories:
 - News
 date: "2018-06-06T00:00:00Z"
-description: Thoughts on Microsoft acquiring GitHub
+Description: Thoughts on Microsoft acquiring GitHub
 image: /assets/images/github-ms-acquisition.png
 tags:
 - Microsoft
 - GitHub
 - News
-title: GitHub Acquisition, Cautiously Optimistic
+Title: GitHub Acquisition, Cautiously Optimistic
 ---
 
 ![Github MS acquisition](/assets/images/github-ms-acquisition.png)

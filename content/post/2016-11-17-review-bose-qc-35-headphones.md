@@ -10,7 +10,7 @@ tags:
 - Bose
 - QC 35
 - Review
-title: 'Review: Bose QC 35 Headphones'
+Title: 'Review: Bose QC 35 Headphones'
 url: /BrettsITBlog/2016/11/review-bose-qc-35-headphones/
 ---
 
