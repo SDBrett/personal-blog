@@ -1,6 +1,8 @@
+@use "sass:meta";
+
 $grid_max_width: 960;
 
-@if global-variable-exists(viewport_size) {
+@if meta.global-variable-exists(viewport_size) {
     @if $viewport_size == widest {
         $grid_max_width: 1600;
     } @else if $viewport_size == wider {

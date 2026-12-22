@@ -69,7 +69,7 @@
         p > code, li > code, td > code, code {
             padding: 3px 7px;
             color: rgba(150, 90, 38, 0.995) !important;
-            background-color: darken(#fefaf5, 6%) !important;
+            background-color: color.adjust(#fefaf5, $lightness: 6%) !important;
         }
     }
 
@@ -125,7 +125,7 @@
         p > code, li > code, td > code, code {
             padding: 3px 7px;
             color: rgba(132, 56, 56, 0.995) !important;
-            background-color: darken(#fbeded, 6%) !important;
+            background-color: color.adjust(#fbeded, $lightness: 6%) !important;
         }
     }
 
@@ -181,7 +181,7 @@
         p > code, li > code, td > code, code {
             padding: 3px 7px;
             color: rgba(47, 103, 141, 0.995) !important;
-            background-color: darken(#e6f3fb, 6%) !important;
+            background-color: color.adjust(#e6f3fb, $lightness: 6%) !important;
         }
     }
 
@@ -237,7 +237,7 @@
         p > code, li > code, td > code, code {
             padding: 3px 7px;
             color: rgba(72, 125, 63, 0.995) !important;
-            background-color: darken(#e8f7e6, 6%) !important;
+            background-color: color.adjust(#e8f7e6, $lightness: 6%) !important;
         }
     }
 }

@@ -1,3 +1,5 @@
+@use "sass:color";
+
 $grid_max_width: {{ hugo.Data.grid.grid_max_width }};
 $grid_max_unit: {{ hugo.Data.grid.grid_max_unit }};
 $grid_main_main_width: {{ hugo.Data.grid.grid_main_main_width }};

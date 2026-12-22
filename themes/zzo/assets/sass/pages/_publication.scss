@@ -69,7 +69,7 @@
       color: themed('body-color') !important;
       background-color: themed('donation-background-color');
       @include on-event {
-        background-color: darken(themed('donation-background-color'), 5%);
+        background-color: color.adjust(themed('donation-background-color'), $lightness: 5%);
       }
     }
   }

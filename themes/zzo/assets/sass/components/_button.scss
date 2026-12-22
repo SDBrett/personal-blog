@@ -74,7 +74,7 @@
 
         @include on-event {
           color: #111;
-          background: darken(themed('button-primary-color'), 4%);
+          background: color.adjust(themed('button-primary-color'), $lightness: 4%);
           border: none;
         }
       }

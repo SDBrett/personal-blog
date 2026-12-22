@@ -7,7 +7,7 @@ $hackercode: '';
     content-pre-color: #eee,
     content-pre-number-color: #666,
     content-pre-background-color: #171f2e,
-    content-pre-header-background-color: darken(#011627, 1.5%),
+    content-pre-header-background-color: color.adjust(#011627, $lightness: -1.5%),
     content-pre-border-background-color: #3a3a3a,
     content-pre-header-color: #FCFCFA,
   );
@@ -18,8 +18,8 @@ $hackercode: '';
     content-pre-color: #344952,
     content-pre-number-color: #aaa,
     content-pre-background-color: #F5F2F0,
-    content-pre-border-background-color: darken(#F5F2F0, 7%),
-    content-pre-header-background-color: darken(#F5F2F0, 3%),
+    content-pre-border-background-color: color.adjust(#F5F2F0, $lightness: -7%),
+    content-pre-header-background-color: color.adjust(#F5F2F0, $lightness: -3%),
     content-pre-header-color: #344952,
   );
 } @else if $theme_hacker_chroma_background == hacker {
@@ -30,7 +30,7 @@ $hackercode: '';
     content-pre-number-color: #666,
     content-pre-background-color: #282a36,
     content-pre-border-background-color: #424242,
-    content-pre-header-background-color: darken(#202420, 1.5%),
+    content-pre-header-background-color: color.adjust(#202420, $lightness: -1.5%),
     content-pre-header-color: #FCFCFA,
   );
 } @else if $theme_hacker_chroma_background == solarized {
@@ -40,8 +40,8 @@ $hackercode: '';
     content-pre-color: #344952,
     content-pre-number-color: #aaa,
     content-pre-background-color: #faf1cd,
-    content-pre-border-background-color: darken(#FBF1D1, 12%),
-    content-pre-header-background-color: darken(#FBF1D1, 6%),
+    content-pre-border-background-color: color.adjust(#FBF1D1, $lightness: -12%),
+    content-pre-header-background-color: color.adjust(#FBF1D1, $lightness: -6%),
     content-pre-header-color: #344952,
   );
 } @else if $theme_hacker_chroma_background == kimbie {
@@ -52,7 +52,7 @@ $hackercode: '';
     content-pre-number-color: #666,
     content-pre-background-color: #362712,
     content-pre-header-color: #8ab1b0,
-    content-pre-header-background-color: lighten(#362712, 3%),
+    content-pre-header-background-color: color.adjust(#362712, $lightness: 3%),
     content-pre-border-background-color: #e3b583,
   );
 } @else {
@@ -63,7 +63,7 @@ $hackercode: '';
     content-pre-number-color: #666,
     content-pre-background-color: #282a36,
     content-pre-border-background-color: #424242,
-    content-pre-header-background-color: darken(#202420, 1.5%),
+    content-pre-header-background-color: color.adjust(#202420, $lightness: -1.5%),
     content-pre-header-color: #FCFCFA,
   );
 }
